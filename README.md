@@ -35,3 +35,57 @@ snakemake -p -j 50 -s step.02.demultiplex_fastq.smk.py --rerun-incomplete --core
 ```
 # step.03.complicated_analysis.ipynb
 - 顾名思义,后期处理的一些示例代码
+
+
+# Citation
+
+如果使用了本分析流程，请引用：
+
+1. Lei Z, Meng H, Lv Z, Liu M, Zhao H, Wu H, Zhang X, Liu L, Zhuang Y, Yin K, Yan Y, Yi C.
+   Detect-seq reveals out-of-protospacer editing and target-strand editing by cytosine base editors.
+   *Nature Methods* 2021; 18(6):643–651. doi:[10.1038/s41592-021-01172-w](https://doi.org/10.1038/s41592-021-01172-w)
+
+2. Lei Z, Meng H, Liu L, Zhao H, Rao X, Yan Y, Wu H, Liu M, He A, Yi C.
+   Mitochondrial base editor induces substantial nuclear off-target mutations.
+   *Nature* 2022; 606(7915):804–811. doi:[10.1038/s41586-022-04836-5](https://doi.org/10.1038/s41586-022-04836-5)
+
+3. Lei Z, Meng H, Rao X, Zhao H, Yi C.
+   Detect-seq, a chemical labeling and biotin pull-down approach for the unbiased and genome-wide off-target evaluation of programmable cytosine base editors.
+   *Nature Protocols* 2023; 18(7):2221–2255. doi:[10.1038/s41596-023-00837-4](https://doi.org/10.1038/s41596-023-00837-4)
+
+BibTeX：
+
+```bibtex
+@article{leiDetectseqRevealsOutofprotospacer2021,
+  title   = {Detect-seq reveals out-of-protospacer editing and target-strand editing by cytosine base editors},
+  author  = {Lei, Zhixin and Meng, Haowei and Lv, Zhicong and Liu, Menghao and Zhao, Huanan and Wu, Hao and Zhang, Xiaoxue and Liu, Lulu and Zhuang, Yuan and Yin, Kailin and Yan, Yongchang and Yi, Chengqi},
+  journal = {Nature Methods},
+  volume  = {18},
+  number  = {6},
+  pages   = {643--651},
+  year    = {2021},
+  doi     = {10.1038/s41592-021-01172-w}
+}
+
+@article{leiMitochondrialBaseEditor2022,
+  title   = {Mitochondrial base editor induces substantial nuclear off-target mutations},
+  author  = {Lei, Zhixin and Meng, Haowei and Liu, Lulu and Zhao, Huanan and Rao, Xichen and Yan, Yongchang and Wu, Hao and Liu, Min and He, Aibin and Yi, Chengqi},
+  journal = {Nature},
+  volume  = {606},
+  number  = {7915},
+  pages   = {804--811},
+  year    = {2022},
+  doi     = {10.1038/s41586-022-04836-5}
+}
+
+@article{leiDetectseqChemicalLabeling2023,
+  title   = {Detect-seq, a chemical labeling and biotin pull-down approach for the unbiased and genome-wide off-target evaluation of programmable cytosine base editors},
+  author  = {Lei, Zhixin and Meng, Haowei and Rao, Xichen and Zhao, Huanan and Yi, Chengqi},
+  journal = {Nature Protocols},
+  volume  = {18},
+  number  = {7},
+  pages   = {2221--2255},
+  year    = {2023},
+  doi     = {10.1038/s41596-023-00837-4}
+}
+```
